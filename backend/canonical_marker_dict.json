@@ -1,0 +1,506 @@
+{
+  "A/G Ratio": {
+    "pattern": "A/G[\\s_]*Ratio[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": null,
+    "min": 1.2,
+    "max": 2.2,
+    "synonyms": []
+  },
+  "ALP (Alkaline Phosphatase / S)": {
+    "pattern": "ALP[\\s_]*\\(Alkaline[\\s_]*Phosphatase[\\s_]*/[\\s_]*S\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "IU/L",
+    "min": 44.0,
+    "max": 121.0,
+    "synonyms": []
+  },
+  "ALT (SGPT) - Low indicates CKD": {
+    "pattern": "ALT[\\s_]*\\(SGPT\\)[\\s_]*\\-[\\s_]*Low[\\s_]*indicates[\\s_]*CKD[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "IU/L",
+    "min": 9.0,
+    "max": 44.0,
+    "synonyms": []
+  },
+  "AST (SGOT)": {
+    "pattern": "AST[\\s_]*\\(SGOT\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "IU/L",
+    "min": 0.0,
+    "max": 40.0,
+    "synonyms": []
+  },
+  "AST/ALT Ratio (calculated)": {
+    "pattern": "AST/ALT[\\s_]*Ratio[\\s_]*\\(calculated\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "U/L",
+    "min": 0.8,
+    "max": 1.2,
+    "synonyms": []
+  },
+  "Albumin (Men's Hormone)": {
+    "pattern": "Albumin[\\s_]*\\(Men's[\\s_]*Hormone\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "g/dL",
+    "min": 3.6,
+    "max": 5.1,
+    "synonyms": []
+  },
+  "Albumin / Serum": {
+    "pattern": "Albumin[\\s_]*/[\\s_]*Serum[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "g/dL",
+    "min": 3.8,
+    "max": 4.9,
+    "synonyms": []
+  },
+  "ApoB (Apolipoprotein B)": {
+    "pattern": "ApoB[\\s_]*\\(Apolipoprotein[\\s_]*B\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mg/dL",
+    "min": 0.0,
+    "max": 90.0,
+    "synonyms": []
+  },
+  "BASOPHILS": {
+    "pattern": "BASOPHILS[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "%",
+    "min": 0.02,
+    "max": null,
+    "synonyms": []
+  },
+  "BASOPHILS (Absolute)": {
+    "pattern": "BASOPHILS[\\s_]*\\(Absolute\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "X10E3/UL",
+    "min": 0.0,
+    "max": 200.0,
+    "synonyms": []
+  },
+  "BUN/Creatinine Ratio": {
+    "pattern": "BUN/Creatinine[\\s_]*Ratio[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": null,
+    "min": 6.0,
+    "max": 22.0,
+    "synonyms": []
+  },
+  "Bilirubin / Total": {
+    "pattern": "Bilirubin[\\s_]*/[\\s_]*Total[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mg/dL",
+    "min": 0.0,
+    "max": 1.2,
+    "synonyms": []
+  },
+  "Bilirubin, Direct": {
+    "pattern": "Bilirubin,[\\s_]*Direct[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mg/dL",
+    "min": 0.0,
+    "max": 0.4,
+    "synonyms": []
+  },
+  "C-REACTIVE PROTEIN (hsCRP)": {
+    "pattern": "C\\-REACTIVE[\\s_]*PROTEIN[\\s_]*\\(hsCRP\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "MG/L",
+    "min": null,
+    "max": 8.0,
+    "synonyms": []
+  },
+  "CHOL / HDLC RATIO": {
+    "pattern": "CHOL[\\s_]*/[\\s_]*HDLC[\\s_]*RATIO[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "CALC",
+    "min": null,
+    "max": 5.0,
+    "synonyms": []
+  },
+  "Calcium / Serum": {
+    "pattern": "Calcium[\\s_]*/[\\s_]*Serum[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mg/dL",
+    "min": 8.7,
+    "max": 10.2,
+    "synonyms": []
+  },
+  "Carbon Dioxide / Total": {
+    "pattern": "Carbon[\\s_]*Dioxide[\\s_]*/[\\s_]*Total[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mmol/L",
+    "min": 20.0,
+    "max": 29.0,
+    "synonyms": []
+  },
+  "Chloride / Serum": {
+    "pattern": "Chloride[\\s_]*/[\\s_]*Serum[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mmol/L",
+    "min": 96.0,
+    "max": 106.0,
+    "synonyms": []
+  },
+  "Cholesterol / Total": {
+    "pattern": "Cholesterol[\\s_]*/[\\s_]*Total[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mg/dL",
+    "min": 100.0,
+    "max": 199.0,
+    "synonyms": []
+  },
+  "Cortisal": {
+    "pattern": "Cortisal[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mcg/dL",
+    "min": 5.0,
+    "max": 25.0,
+    "synonyms": []
+  },
+  "Creatinine / Serum": {
+    "pattern": "Creatinine[\\s_]*/[\\s_]*Serum[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mg/dL",
+    "min": 0.76,
+    "max": 1.27,
+    "synonyms": []
+  },
+  "EOSINOPHILS": {
+    "pattern": "EOSINOPHILS[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "%",
+    "min": null,
+    "max": null,
+    "synonyms": []
+  },
+  "EOSINOPHILS (Absolute)": {
+    "pattern": "EOSINOPHILS[\\s_]*\\(Absolute\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "X10E3/UL",
+    "min": 15.0,
+    "max": 500.0,
+    "synonyms": []
+  },
+  "FIB-4 Index": {
+    "pattern": "FIB\\-4[\\s_]*Index[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": null,
+    "min": 0.0,
+    "max": 2.67,
+    "synonyms": []
+  },
+  "Folate (Folic Acid) / Serum": {
+    "pattern": "Folate[\\s_]*\\(Folic[\\s_]*Acid\\)[\\s_]*/[\\s_]*Serum[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "ng/mL",
+    "min": 3.0,
+    "max": null,
+    "synonyms": []
+  },
+  "GGT (Live Enzyme) Gamma-Glutamyl Transferase": {
+    "pattern": "GGT[\\s_]*\\(Live[\\s_]*Enzyme\\)[\\s_]*Gamma\\-Glutamyl[\\s_]*Transferase[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": null,
+    "min": null,
+    "max": 14.0,
+    "synonyms": []
+  },
+  "Globulin / Total": {
+    "pattern": "Globulin[\\s_]*/[\\s_]*Total[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "g/dL",
+    "min": 1.5,
+    "max": 4.5,
+    "synonyms": []
+  },
+  "Glucose / Serum": {
+    "pattern": "Glucose[\\s_]*/[\\s_]*Serum[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mg/dL",
+    "min": 65.0,
+    "max": 99.0,
+    "synonyms": []
+  },
+  "GlycA": {
+    "pattern": "GlycA[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "UMOL/L",
+    "min": 0.0,
+    "max": 400.0,
+    "synonyms": []
+  },
+  "HDL Cholesterol (HDL-C)": {
+    "pattern": "HDL[\\s_]*Cholesterol[\\s_]*\\(HDL\\-C\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mg/dL",
+    "min": 39.0,
+    "max": null,
+    "synonyms": []
+  },
+  "Hematocrit": {
+    "pattern": "Hematocrit[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "%",
+    "min": 38.5,
+    "max": 50.0,
+    "synonyms": []
+  },
+  "Hemoglobin": {
+    "pattern": "Hemoglobin[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "g/dL",
+    "min": 13.2,
+    "max": 17.1,
+    "synonyms": []
+  },
+  "Hemoglobin A1c": {
+    "pattern": "Hemoglobin[\\s_]*A1c[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "%",
+    "min": 4.8,
+    "max": 5.7,
+    "synonyms": []
+  },
+  "Immature Grans (Abs)": {
+    "pattern": "Immature[\\s_]*Grans[\\s_]*\\(Abs\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "X10E3/UL",
+    "min": 0.0,
+    "max": 0.1,
+    "synonyms": []
+  },
+  "Immature Granulocytes": {
+    "pattern": "Immature[\\s_]*Granulocytes[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "%",
+    "min": null,
+    "max": null,
+    "synonyms": []
+  },
+  "LDL Cholesterol Calc (LDL-C)": {
+    "pattern": "LDL[\\s_]*Cholesterol[\\s_]*Calc[\\s_]*\\(LDL\\-C\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mg/dL",
+    "min": 0.0,
+    "max": 99.0,
+    "synonyms": []
+  },
+  "LDL/HDL Ratio": {
+    "pattern": "LDL/HDL[\\s_]*Ratio[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "RATIO UNITS",
+    "min": null,
+    "max": 5.0,
+    "synonyms": []
+  },
+  "Lead": {
+    "pattern": "Lead[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mcg/dL",
+    "min": null,
+    "max": 3.5,
+    "synonyms": []
+  },
+  "Lymphs": {
+    "pattern": "Lymphs[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "%",
+    "min": null,
+    "max": null,
+    "synonyms": []
+  },
+  "Lymphs (Absolute)": {
+    "pattern": "Lymphs[\\s_]*\\(Absolute\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "X10E3/UL",
+    "min": 850.0,
+    "max": 3900.0,
+    "synonyms": []
+  },
+  "MCH": {
+    "pattern": "MCH[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "PG",
+    "min": 27.0,
+    "max": 33.0,
+    "synonyms": []
+  },
+  "MCHC": {
+    "pattern": "MCHC[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "g/dL",
+    "min": 32.0,
+    "max": 36.0,
+    "synonyms": []
+  },
+  "MCV": {
+    "pattern": "MCV[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "FL",
+    "min": 79.0,
+    "max": 97.0,
+    "synonyms": []
+  },
+  "MPV": {
+    "pattern": "MPV[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "FL",
+    "min": 7.5,
+    "max": 12.5,
+    "synonyms": []
+  },
+  "Monocytes": {
+    "pattern": "Monocytes[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "%",
+    "min": null,
+    "max": null,
+    "synonyms": []
+  },
+  "Monocytes(Absolute)": {
+    "pattern": "Monocytes\\(Absolute\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "X10E3/UL",
+    "min": 200.0,
+    "max": 950.0,
+    "synonyms": []
+  },
+  "Neutrophils": {
+    "pattern": "Neutrophils[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "%",
+    "min": null,
+    "max": null,
+    "synonyms": []
+  },
+  "Neutrophils (Absolute)": {
+    "pattern": "Neutrophils[\\s_]*\\(Absolute\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "X10E3/UL",
+    "min": 1500.0,
+    "max": 7800.0,
+    "synonyms": []
+  },
+  "Non-HDL Cholesterol": {
+    "pattern": "Non\\-HDL[\\s_]*Cholesterol[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mg/dL",
+    "min": null,
+    "max": 129.0,
+    "synonyms": []
+  },
+  "Platelets": {
+    "pattern": "Platelets[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "X10E3/UL",
+    "min": 140.0,
+    "max": 400.0,
+    "synonyms": []
+  },
+  "Potassium / Serum": {
+    "pattern": "Potassium[\\s_]*/[\\s_]*Serum[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mmol/L",
+    "min": 3.5,
+    "max": 5.2,
+    "synonyms": []
+  },
+  "Prostate Specific Ag / Serum (PSA)": {
+    "pattern": "Prostate[\\s_]*Specific[\\s_]*Ag[\\s_]*/[\\s_]*Serum[\\s_]*\\(PSA\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "ng/mL",
+    "min": 0.0,
+    "max": 4.0,
+    "synonyms": []
+  },
+  "Protein / Total / Serum": {
+    "pattern": "Protein[\\s_]*/[\\s_]*Total[\\s_]*/[\\s_]*Serum[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "g/dL",
+    "min": 6.0,
+    "max": 8.5,
+    "synonyms": []
+  },
+  "RBC (Red Blood Cell)": {
+    "pattern": "RBC[\\s_]*\\(Red[\\s_]*Blood[\\s_]*Cell\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "X10E6/UL",
+    "min": 4.2,
+    "max": 5.8,
+    "synonyms": []
+  },
+  "RDW": {
+    "pattern": "RDW[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "%",
+    "min": 11.0,
+    "max": 15.4,
+    "synonyms": []
+  },
+  "SHBG (Sex Hormone Binding Globulin)": {
+    "pattern": "SHBG[\\s_]*\\(Sex[\\s_]*Hormone[\\s_]*Binding[\\s_]*Globulin\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "nmol/L",
+    "min": 22.0,
+    "max": 77.0,
+    "synonyms": []
+  },
+  "Sodium / Serum": {
+    "pattern": "Sodium[\\s_]*/[\\s_]*Serum[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mmol/L",
+    "min": 134.0,
+    "max": 144.0,
+    "synonyms": []
+  },
+  "T4, Free": {
+    "pattern": "T4,[\\s_]*Free[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "ng/dL",
+    "min": 0.8,
+    "max": 1.8,
+    "synonyms": []
+  },
+  "TSH": {
+    "pattern": "TSH[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "UIU/ML",
+    "min": 0.45,
+    "max": 4.5,
+    "synonyms": []
+  },
+  "Testosterone, Free": {
+    "pattern": "Testosterone,[\\s_]*Free[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "PG/ML",
+    "min": 46.0,
+    "max": 224.0,
+    "synonyms": []
+  },
+  "Testosterone, Total, MS": {
+    "pattern": "Testosterone,[\\s_]*Total,[\\s_]*MS[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "ng/dL",
+    "min": 250.0,
+    "max": 1100.0,
+    "synonyms": []
+  },
+  "Testosterone,Bioavailable": {
+    "pattern": "Testosterone,Bioavailable[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "ng/dL",
+    "min": 110.0,
+    "max": 575.0,
+    "synonyms": []
+  },
+  "Thyroxine (T4)": {
+    "pattern": "Thyroxine[\\s_]*\\(T4\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "UG/DL",
+    "min": 4.5,
+    "max": 12.0,
+    "synonyms": []
+  },
+  "Triglycerides": {
+    "pattern": "Triglycerides[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mg/dL",
+    "min": 0.0,
+    "max": 149.0,
+    "synonyms": []
+  },
+  "Triglycerides / HDL (Insulin Resistance": {
+    "pattern": "Triglycerides[\\s_]*/[\\s_]*HDL[\\s_]*\\(Insulin[\\s_]*Resistance[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mg/dL",
+    "min": null,
+    "max": 2.0,
+    "synonyms": []
+  },
+  "UREA NITROGEN (BUN)": {
+    "pattern": "UREA[\\s_]*NITROGEN[\\s_]*\\(BUN\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mg/dL",
+    "min": 7.0,
+    "max": 25.0,
+    "synonyms": []
+  },
+  "VLDL Cholesterol Cal": {
+    "pattern": "VLDL[\\s_]*Cholesterol[\\s_]*Cal[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "mg/dL",
+    "min": 5.0,
+    "max": 40.0,
+    "synonyms": []
+  },
+  "Vitamin B12": {
+    "pattern": "Vitamin[\\s_]*B12[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "PG/ML",
+    "min": 200.0,
+    "max": 1100.0,
+    "synonyms": []
+  },
+  "Vitamin D / 25-Hydroxy / Serum": {
+    "pattern": "Vitamin[\\s_]*D[\\s_]*/[\\s_]*25\\-Hydroxy[\\s_]*/[\\s_]*Serum[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "ng/mL",
+    "min": 30.0,
+    "max": 100.0,
+    "synonyms": []
+  },
+  "WBC (White Blood Cell)": {
+    "pattern": "WBC[\\s_]*\\(White[\\s_]*Blood[\\s_]*Cell\\)[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "X10E3/UL",
+    "min": 3.8,
+    "max": 10.8,
+    "synonyms": []
+  },
+  "eGFR If Africn Am": {
+    "pattern": "eGFR[\\s_]*If[\\s_]*Africn[\\s_]*Am[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "ML/MIN/1.73",
+    "min": 59.0,
+    "max": null,
+    "synonyms": []
+  },
+  "eGFR If NonAfricn Am": {
+    "pattern": "eGFR[\\s_]*If[\\s_]*NonAfricn[\\s_]*Am[^:\\d]*[:\\s]*([\\d.]+)",
+    "units": "ML/MIN/1.73",
+    "min": 59.0,
+    "max": null,
+    "synonyms": []
+  }
+}
